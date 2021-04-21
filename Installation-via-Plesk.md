@@ -2,7 +2,7 @@ Hallo,
 
 hier erklärt, findest Du die Installationsanleitung für Plesk. Erklärungsweise in Schritten:
 
-* 1. Schritt:
+* Schritt 1
 Zunächst legen wir eine Domain oder x-beliebige Subdomain in Plesk an.
 
 * 2. Schritt
