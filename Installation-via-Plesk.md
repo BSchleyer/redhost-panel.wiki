@@ -16,7 +16,6 @@ Sobald die Datenbank erstellt ist, logge dich über PhpMyAdmin ein und importier
 * Schritt 4:
 Passe nun die .env (Konfigurationsdatei) an. Hierfür werden die Datenbankinformationen benötigt und die Seiten-URL.
 Bei der Seiten-URL ist dringend zu beachten, dass nach der URL ein Backslash sog. "/" eingetragen werden muss.
-
 Dann füge einen beliebigen Key für CRONE_KEY ein, für das Abfrufen des Cronjobs. Dieser Key, sollte nicht einfach aufrufbar sein. 
 In diesem Beispiel verwenden wir: 123 als CRONE_KEY.
 
