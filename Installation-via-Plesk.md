@@ -47,9 +47,7 @@ In diesem Beispiel verwenden wir: 123 als CRONE_KEY.
  -> Das selbe, nur mit /crone/traffic_queue/123
  -> Interval * * * * *
 
-Ich hoffe, dass dir die Hilfe helfen konnte. Sollte etwas nicht so funktionieren oder fehlerhaft sein - gerne eine kurze Nachricht via Discord o.Ä.
-
-Discord-Tag: Björn Schleyer#5384
+Ich hoffe, dass dir die Hilfe helfen konnte.
 
 Dann wünsche ich noch einen guten Tag und bleib Gesund!
 
